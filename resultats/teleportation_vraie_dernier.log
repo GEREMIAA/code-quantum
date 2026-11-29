@@ -1,0 +1,7 @@
+15:46:18 Compte : plan open / free ; temps gratuit restant 388 s
+15:46:22 Machine : ibm_kingston (file : 0 jobs)
+15:46:23 12 circuits ; portes à 2 qubits : [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+15:46:24 Job envoyé : dc63lg5hdvas73brta50 — attente...
+15:46:48 Temps quantique consommé (selon IBM) : 0 s
+15:46:48 VRAIE puce ibm_kingston | AVEC corrections : fidélités |0> 94.1, |1> 94.2, |+> 95.7, |-> 94.7, |+i> 93.8, |-i> 93.8 % → moyenne 94.4 %  (parfait 100 %, limite classique 66,7 %)
+15:46:48 VRAIE puce ibm_kingston | SANS corrections : fidélités |0> 49.9, |1> 51.2, |+> 50.7, |-> 50.1, |+i> 50.5, |-i> 48.6 % → moyenne 50.2 %  (parfait 50 %, limite classique 66,7 %)

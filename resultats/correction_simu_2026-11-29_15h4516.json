@@ -1,0 +1,186 @@
+{
+ "parfait": [
+  {
+   "d": 3,
+   "bit": 0,
+   "tirs": 4000,
+   "erreur_logique": 0.0,
+   "erreur_physique": 0.0,
+   "alertes_par_vigie": 0.0,
+   "comptes_distincts": 1
+  },
+  {
+   "d": 3,
+   "bit": 1,
+   "tirs": 4000,
+   "erreur_logique": 0.0,
+   "erreur_physique": 0.0,
+   "alertes_par_vigie": 0.0,
+   "comptes_distincts": 1
+  },
+  {
+   "d": 5,
+   "bit": 0,
+   "tirs": 4000,
+   "erreur_logique": 0.0,
+   "erreur_physique": 0.0,
+   "alertes_par_vigie": 0.0,
+   "comptes_distincts": 1
+  },
+  {
+   "d": 5,
+   "bit": 1,
+   "tirs": 4000,
+   "erreur_logique": 0.0,
+   "erreur_physique": 0.0,
+   "alertes_par_vigie": 0.0,
+   "comptes_distincts": 1
+  },
+  {
+   "d": 7,
+   "bit": 0,
+   "tirs": 4000,
+   "erreur_logique": 0.0,
+   "erreur_physique": 0.0,
+   "alertes_par_vigie": 0.0,
+   "comptes_distincts": 1
+  },
+  {
+   "d": 7,
+   "bit": 1,
+   "tirs": 4000,
+   "erreur_logique": 0.0,
+   "erreur_physique": 0.0,
+   "alertes_par_vigie": 0.0,
+   "comptes_distincts": 1
+  },
+  {
+   "d": 9,
+   "bit": 0,
+   "tirs": 4000,
+   "erreur_logique": 0.0,
+   "erreur_physique": 0.0,
+   "alertes_par_vigie": 0.0,
+   "comptes_distincts": 1
+  },
+  {
+   "d": 9,
+   "bit": 1,
+   "tirs": 4000,
+   "erreur_logique": 0.0,
+   "erreur_physique": 0.0,
+   "alertes_par_vigie": 0.0,
+   "comptes_distincts": 1
+  },
+  {
+   "d": 11,
+   "bit": 0,
+   "tirs": 4000,
+   "erreur_logique": 0.0,
+   "erreur_physique": 0.0,
+   "alertes_par_vigie": 0.0,
+   "comptes_distincts": 1
+  },
+  {
+   "d": 11,
+   "bit": 1,
+   "tirs": 4000,
+   "erreur_logique": 0.0,
+   "erreur_physique": 0.0,
+   "alertes_par_vigie": 0.0,
+   "comptes_distincts": 1
+  }
+ ],
+ "bruit": [
+  {
+   "d": 3,
+   "bit": 0,
+   "tirs": 4000,
+   "erreur_logique": 0.00025,
+   "erreur_physique": 0.012416666666666666,
+   "alertes_par_vigie": 0.013833333333333333,
+   "comptes_distincts": 28
+  },
+  {
+   "d": 3,
+   "bit": 1,
+   "tirs": 4000,
+   "erreur_logique": 0.0005,
+   "erreur_physique": 0.0135,
+   "alertes_par_vigie": 0.014291666666666666,
+   "comptes_distincts": 31
+  },
+  {
+   "d": 5,
+   "bit": 0,
+   "tirs": 4000,
+   "erreur_logique": 0.0,
+   "erreur_physique": 0.0158,
+   "alertes_par_vigie": 0.0159375,
+   "comptes_distincts": 84
+  },
+  {
+   "d": 5,
+   "bit": 1,
+   "tirs": 4000,
+   "erreur_logique": 0.0,
+   "erreur_physique": 0.0186,
+   "alertes_par_vigie": 0.017395833333333333,
+   "comptes_distincts": 90
+  },
+  {
+   "d": 7,
+   "bit": 0,
+   "tirs": 4000,
+   "erreur_logique": 0.0,
+   "erreur_physique": 0.018214285714285714,
+   "alertes_par_vigie": 0.015152777777777777,
+   "comptes_distincts": 156
+  },
+  {
+   "d": 7,
+   "bit": 1,
+   "tirs": 4000,
+   "erreur_logique": 0.0,
+   "erreur_physique": 0.019321428571428573,
+   "alertes_par_vigie": 0.017277777777777777,
+   "comptes_distincts": 166
+  },
+  {
+   "d": 9,
+   "bit": 0,
+   "tirs": 4000,
+   "erreur_logique": 0.0,
+   "erreur_physique": 0.017888888888888888,
+   "alertes_par_vigie": 0.0150625,
+   "comptes_distincts": 248
+  },
+  {
+   "d": 9,
+   "bit": 1,
+   "tirs": 4000,
+   "erreur_logique": 0.0,
+   "erreur_physique": 0.020888888888888887,
+   "alertes_par_vigie": 0.016989583333333332,
+   "comptes_distincts": 250
+  },
+  {
+   "d": 11,
+   "bit": 0,
+   "tirs": 4000,
+   "erreur_logique": 0.0,
+   "erreur_physique": 0.01975,
+   "alertes_par_vigie": 0.014825,
+   "comptes_distincts": 343
+  },
+  {
+   "d": 11,
+   "bit": 1,
+   "tirs": 4000,
+   "erreur_logique": 0.0,
+   "erreur_physique": 0.024227272727272726,
+   "alertes_par_vigie": 0.019458333333333334,
+   "comptes_distincts": 412
+  }
+ ]
+}

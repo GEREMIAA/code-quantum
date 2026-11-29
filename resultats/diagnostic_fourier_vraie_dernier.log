@@ -1,0 +1,19 @@
+15:48:17 Compte : plan open / free ; temps gratuit restant 328 s
+15:48:21 Machine : ibm_kingston (file : 1 jobs)
+15:48:22 6 circuits ; portes à 2 qubits : [130, 130, 130, 130, 0, 0]
+15:48:23 Job envoyé : dc63mduq4uuc73ab1p60 — attente...
+15:48:47 Temps quantique consommé (selon IBM) : 0 s
+15:48:47 VRAIE puce ibm_kingston — qubits physiques lus (qubit 0 … 4) : [2, 3, 1, 4, 16]
+15:48:47    lecture directe : P(lire 1 | état 0) = 0.8, 0.3, 0.2, 0.8, 0.8 %  ;  P(lire 0 | état 1) = 2.1, 1.2, 1.1, 1.0, 1.1 %
+15:48:47    jumeaux : écart sur la proportion de 1 (points de %) par qubit 0…4
+15:48:47       normal   +10.8   +8.0   +5.4  +10.0   +3.3
+15:48:47       inversé  +13.0   +9.7   +7.0  +10.0   +5.0
+15:48:47       → part LECTURE  -1.1   -0.9   -0.8   -0.0   -0.9   | part PORTES +11.9   +8.9   +6.2  +10.0   +4.2
+15:48:47       normal  : part des k ≥ 16 = 42.0 %  (puce parfaite 31.2 %)
+15:48:47       inversé : part des k ≥ 16 = 44.2 %  (puce parfaite 31.2 %)
+15:48:47    sans habitude : écart sur la proportion de 1 (points de %) par qubit 0…4
+15:48:47       normal    +9.9   +9.8   +8.5  +10.4   +3.6
+15:48:47       inversé  +11.1  +10.4   +8.2  +11.9   +4.1
+15:48:47       → part LECTURE  -0.6   -0.3   +0.2   -0.8   -0.3   | part PORTES +10.5  +10.1   +8.4  +11.2   +3.9
+15:48:47       normal  : part des k ≥ 16 = 41.2 %  (puce parfaite 31.2 %)
+15:48:47       inversé : part des k ≥ 16 = 42.3 %  (puce parfaite 31.2 %)

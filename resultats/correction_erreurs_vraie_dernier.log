@@ -1,0 +1,11 @@
+15:47:42 Compte : plan open / free ; temps gratuit restant 341 s
+15:47:45 Machine : ibm_kingston (file : 1 jobs)
+15:47:46 10 circuits ; portes à 2 qubits : [12, 12, 24, 24, 36, 36, 48, 48, 60, 60]
+15:47:47 Job envoyé : dc63m4ts2omc738hg6k0 — attente...
+15:48:14 Temps quantique consommé (selon IBM) : 13 s
+15:48:14 VRAIE puce ibm_kingston :
+15:48:14    d =  3 ( 5 qubits) : erreur d'un qubit seul  3.23 %  →  erreur logique (majorité)  0.438 %   | alertes des vigies   5.2 %
+15:48:14    d =  5 ( 9 qubits) : erreur d'un qubit seul  5.57 %  →  erreur logique (majorité)  0.462 %   | alertes des vigies   5.8 %
+15:48:14    d =  7 (13 qubits) : erreur d'un qubit seul  4.23 %  →  erreur logique (majorité)  0.037 %   | alertes des vigies   5.0 %
+15:48:14    d =  9 (17 qubits) : erreur d'un qubit seul  4.45 %  →  erreur logique (majorité)  0.000 %   | alertes des vigies   5.2 %
+15:48:14    d = 11 (21 qubits) : erreur d'un qubit seul  5.06 %  →  erreur logique (majorité)  0.000 %   | alertes des vigies   5.2 %

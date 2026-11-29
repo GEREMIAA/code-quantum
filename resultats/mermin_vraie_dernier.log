@@ -1,0 +1,9 @@
+15:46:48 28 réglages de mesure (4 + 8 + 16)
+15:46:52 Compte : plan open / free ; temps gratuit restant 373 s
+15:46:55 Machine : ibm_kingston (file : 0 jobs)
+15:46:56 28 circuits ; portes à 2 qubits : [2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+15:46:58 Job envoyé : dc63loeq4uuc73ab1o10 — attente...
+15:47:37 Temps quantique consommé (selon IBM) : 32 s
+15:47:38 VRAIE puce ibm_kingston | n = 3 : M = 3.700 ± 0.012  (classique ≤ 2, quantique 4) → +142 écarts-types au-dessus de la limite classique
+15:47:38 VRAIE puce ibm_kingston | n = 4 : M = 7.013 ± 0.022  (classique ≤ 4, quantique 8) → +140 écarts-types au-dessus de la limite classique
+15:47:38 VRAIE puce ibm_kingston | n = 5 : M = 13.594 ± 0.033  (classique ≤ 4, quantique 16) → +288 écarts-types au-dessus de la limite classique

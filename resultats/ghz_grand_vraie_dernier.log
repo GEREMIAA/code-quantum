@@ -1,0 +1,15 @@
+15:48:51 Compte : plan open / free ; temps gratuit restant 310 s
+15:48:54 Machine : ibm_kingston (file : 1 jobs)
+15:48:55 20 circuits ; portes à 2 qubits : [4, 4, 9, 9, 19, 19, 29, 29, 39, 39, 49, 49, 59, 59, 79, 79, 99, 99, 119, 119]
+15:48:56 Job envoyé : dc63mm5hdvas73brtbp0 — attente...
+15:49:45 Temps quantique consommé (selon IBM) : 23 s
+15:49:45 VRAIE puce ibm_kingston | n =   5 : tous d'accord P =  93.2 %  parité C = +0.885  → F ≈ 0.909 (intrication des n qubits : F > 0,5)
+15:49:45 VRAIE puce ibm_kingston | n =  10 : tous d'accord P =  85.6 %  parité C = +0.782  → F ≈ 0.819 (intrication des n qubits : F > 0,5)
+15:49:45 VRAIE puce ibm_kingston | n =  20 : tous d'accord P =  70.2 %  parité C = +0.595  → F ≈ 0.648 (intrication des n qubits : F > 0,5)
+15:49:45 VRAIE puce ibm_kingston | n =  30 : tous d'accord P =  59.8 %  parité C = +0.436  → F ≈ 0.517 (intrication des n qubits : F > 0,5)
+15:49:45 VRAIE puce ibm_kingston | n =  40 : tous d'accord P =  47.1 %  parité C = +0.329  → F ≈ 0.400 
+15:49:45 VRAIE puce ibm_kingston | n =  50 : tous d'accord P =  36.4 %  parité C = +0.230  → F ≈ 0.297 
+15:49:45 VRAIE puce ibm_kingston | n =  60 : tous d'accord P =  30.6 %  parité C = +0.169  → F ≈ 0.237 
+15:49:45 VRAIE puce ibm_kingston | n =  80 : tous d'accord P =  19.8 %  parité C = +0.067  → F ≈ 0.132 
+15:49:45 VRAIE puce ibm_kingston | n = 100 : tous d'accord P =  13.5 %  parité C = +0.034  → F ≈ 0.084 
+15:49:45 VRAIE puce ibm_kingston | n = 120 : tous d'accord P =   7.9 %  parité C = -0.009  → F ≈ 0.035 

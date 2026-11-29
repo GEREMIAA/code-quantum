@@ -1,0 +1,110 @@
+{
+ "machine": "ibm_kingston",
+ "job": "dc63m4ts2omc738hg6k0",
+ "usage_s": 13,
+ "reste_avant_s": 341,
+ "portes_2q": [
+  12,
+  12,
+  24,
+  24,
+  36,
+  36,
+  48,
+  48,
+  60,
+  60
+ ],
+ "res": [
+  {
+   "d": 3,
+   "bit": 0,
+   "tirs": 4000,
+   "erreur_logique": 0.0,
+   "erreur_physique": 0.002416666666666667,
+   "alertes_par_vigie": 0.03679166666666667,
+   "comptes_distincts": 41
+  },
+  {
+   "d": 3,
+   "bit": 1,
+   "tirs": 4000,
+   "erreur_logique": 0.00875,
+   "erreur_physique": 0.06216666666666667,
+   "alertes_par_vigie": 0.067875,
+   "comptes_distincts": 99
+  },
+  {
+   "d": 5,
+   "bit": 0,
+   "tirs": 4000,
+   "erreur_logique": 0.0,
+   "erreur_physique": 0.01345,
+   "alertes_par_vigie": 0.03239583333333333,
+   "comptes_distincts": 106
+  },
+  {
+   "d": 5,
+   "bit": 1,
+   "tirs": 4000,
+   "erreur_logique": 0.00925,
+   "erreur_physique": 0.09785,
+   "alertes_par_vigie": 0.08272916666666667,
+   "comptes_distincts": 387
+  },
+  {
+   "d": 7,
+   "bit": 0,
+   "tirs": 4000,
+   "erreur_logique": 0.0,
+   "erreur_physique": 0.012821428571428572,
+   "alertes_par_vigie": 0.03090277777777778,
+   "comptes_distincts": 208
+  },
+  {
+   "d": 7,
+   "bit": 1,
+   "tirs": 4000,
+   "erreur_logique": 0.00075,
+   "erreur_physique": 0.07171428571428572,
+   "alertes_par_vigie": 0.06972222222222223,
+   "comptes_distincts": 585
+  },
+  {
+   "d": 9,
+   "bit": 0,
+   "tirs": 4000,
+   "erreur_logique": 0.0,
+   "erreur_physique": 0.009805555555555555,
+   "alertes_par_vigie": 0.0258125,
+   "comptes_distincts": 273
+  },
+  {
+   "d": 9,
+   "bit": 1,
+   "tirs": 4000,
+   "erreur_logique": 0.0,
+   "erreur_physique": 0.07919444444444444,
+   "alertes_par_vigie": 0.07763541666666667,
+   "comptes_distincts": 1047
+  },
+  {
+   "d": 11,
+   "bit": 0,
+   "tirs": 4000,
+   "erreur_logique": 0.0,
+   "erreur_physique": 0.011954545454545454,
+   "alertes_par_vigie": 0.02815,
+   "comptes_distincts": 392
+  },
+  {
+   "d": 11,
+   "bit": 1,
+   "tirs": 4000,
+   "erreur_logique": 0.0,
+   "erreur_physique": 0.08927272727272727,
+   "alertes_par_vigie": 0.07580833333333334,
+   "comptes_distincts": 1445
+  }
+ ]
+}
