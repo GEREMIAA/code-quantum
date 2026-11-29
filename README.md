@@ -40,6 +40,8 @@ python casser_rsa_15.py --vraie --oui # vraie puce (vérifie d'abord que le plan
 
 Le même principe vaut pour `bell_chsh.py`, `mermin.py`, `ghz_grand.py`, `teleportation.py`, `correction_erreurs.py`, `grover_jumeaux.py`, `fourier_jumeaux.py` et `diagnostic_fourier.py`.
 
+**En préparation : `comptage_jumeaux.py`.** La puce *compte* les nombres jumeaux (p et p + 2 premiers) sans les lister, à partir de la vitesse de la « vague » de Grover (0 à 6 tours, 5 et 6 qubits). Pour l'instant, seulement en simulation (`--matin`, `--simu`) : avec le bruit imité d'ibm_fez, l'estimation quantique est plus serrée que le simple tirage au hasard, mais biaisée (6 qubits : 5,9 au lieu de 7). Le passage sur la vraie puce viendra ensuite.
+
 **La clé IBM ne doit jamais entrer dans le dépôt.** Les programmes la lisent dans la variable d'environnement `IBM_QUANTUM_CLE` ou dans le fichier `~/.config/ibm_quantum_cle` (à protéger avec `chmod 600`).
 
 **Garde-fous :** avant chaque envoi, chaque programme vérifie que le plan est gratuit. Il refuse d'envoyer s'il reste moins de 3 minutes, et plafonne chaque envoi à 60 s. En tout, les huit expériences ont pris environ 4 min 45 s de puce, pour 0 €.

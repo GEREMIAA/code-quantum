@@ -1,0 +1,92 @@
+{
+ "source": {
+  "machine": "ibm_fez",
+  "job": "dc5t1rls2omc738h89h0"
+ },
+ "analyses": [
+  {
+   "titre": "0 tour seulement",
+   "M": 5.0600000000000005,
+   "lambda": 1.0,
+   "fond": null,
+   "intervalles_95": [
+    [
+     4.71,
+     5.43
+    ]
+   ],
+   "largeur_totale": 0.7199999999999998,
+   "contient_le_vrai": true
+  },
+  {
+   "titre": "0 à 3 tours",
+   "M": 4.0600000000000005,
+   "lambda": 0.5650000000000001,
+   "fond": null,
+   "intervalles_95": [
+    [
+     3.88,
+     4.27
+    ]
+   ],
+   "largeur_totale": 0.3899999999999997,
+   "contient_le_vrai": false
+  },
+  {
+   "titre": "0 à 3 tours",
+   "M": 4.92,
+   "lambda": 0.435,
+   "fond": 0.23500000000000001,
+   "intervalles_95": [
+    [
+     4.67,
+     5.15
+    ]
+   ],
+   "largeur_totale": 0.4800000000000004,
+   "contient_le_vrai": true
+  },
+  {
+   "titre": "1 à 3 tours seulement (sans le point classique)",
+   "M": 4.78,
+   "lambda": 0.44,
+   "fond": 0.23,
+   "intervalles_95": [
+    [
+     4.470000000000001,
+     5.09
+    ]
+   ],
+   "largeur_totale": 0.6199999999999992,
+   "contient_le_vrai": true
+  },
+  {
+   "titre": "puce parfaite, 0 à 3 tours",
+   "M": 5.0,
+   "lambda": 1.0,
+   "fond": null,
+   "intervalles_95": [
+    [
+     4.97,
+     5.03
+    ]
+   ],
+   "largeur_totale": 0.0600000000000005,
+   "contient_le_vrai": true
+  },
+  {
+   "titre": "puce parfaite, 1 à 3 tours",
+   "M": 5.0,
+   "lambda": 1.0,
+   "fond": null,
+   "intervalles_95": [
+    [
+     4.97,
+     5.03
+    ]
+   ],
+   "largeur_totale": 0.0600000000000005,
+   "contient_le_vrai": true
+  }
+ ]
+}
