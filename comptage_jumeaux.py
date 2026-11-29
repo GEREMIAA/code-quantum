@@ -22,7 +22,7 @@ parmi ces tirs est un comptage CLASSIQUE par échantillonnage.
 
   python comptage_jumeaux.py --matin          gratuit : les données Grover du 29/11/2026 au matin (5 qubits, 0-3 tours)
   python comptage_jumeaux.py --simu           gratuit : 5 et 6 qubits, 0 à 6 tours, bruit imité d'ibm_fez
-  python comptage_jumeaux.py --vraie --oui    vraie puce : 14 circuits × 8 000 tirs
+  python comptage_jumeaux.py --vraie --oui    vraie puce : 14 circuits × 8 000 tirs (≈ 130 s, plafond 150 s)
 """
 import glob
 import json
@@ -200,7 +200,7 @@ def main():
     elif "--vraie" in sys.argv:
         if "--oui" not in sys.argv:
             raise SystemExit("Il faut --oui : accord explicite avant d'utiliser la vraie puce.")
-        r = envoyer(qcs, TIRS, max(TAILLES))
+        r = envoyer(qcs, TIRS, max(TAILLES), plafond_s=150)  # 14 × 8 000 tirs ≈ 130 s
         comptes, tq = r["comptes"], r["traduits"]
         titre = f"VRAIE puce {r['machine']}, job {r['job']}"
         extra = {k: v for k, v in r.items() if k not in ("comptes", "backend", "traduits")}

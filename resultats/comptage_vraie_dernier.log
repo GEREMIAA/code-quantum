@@ -1,0 +1,39 @@
+17:58:40 Compte : plan open / free ; temps gratuit restant 287 s
+17:58:43 Machine : ibm_fez (file : 1 jobs)
+17:58:45 14 circuits ; portes à 2 qubits : [0, 104, 196, 306, 407, 508, 609, 0, 234, 472, 721, 1038, 1286, 1526]
+17:58:47 Job envoyé : dc65jhuq4uuc73ab3us0 — attente...
+17:59:32 Temps quantique consommé (selon IBM) : 36 s
+
+=== VRAIE puce ibm_fez, job dc65jhuq4uuc73ab3us0 : 5 qubits, N = 32, vrai nombre de jumeaux M = 5 [3, 5, 11, 17, 29]
+    tours        :      0       1       2       3       4       5       6
+    mesuré (%)   :   15.5    47.8    35.6    23.4    23.3    20.8    17.7
+    parfait (%)  :   15.6    88.1    80.2     8.6    24.3    94.2    70.8
+    portes 2q    :      0     104     196     306     407     508     609
+  CLASSIQUE (0 tour : tirage au hasard)
+     M = 4,96   (vrai : 5)   95 % : [4,71 ; 5,21]  (largeur 0,50)
+  QUANTIQUE, bruit naïf, tous les tours
+     M = 5,99   (vrai : 5)   95 % : [5,85 ; 6,13]  (largeur 0,28)  λ = 0,45  | χ² = 691,2 pour 5 ddl, p = 0,000
+  QUANTIQUE, bruit libre, tous les tours
+     M = 4,57   (vrai : 5)   95 % : [4,41 ; 4,73]  (largeur 0,32)  λ = 0,42  fond = 21,5 %  | χ² = 159,0 pour 4 ddl, p = 0,000
+  QUANTIQUE, bruit libre, SANS le tour 0
+     M = 4,24   (vrai : 5)   95 % : [4,04 ; 4,43]  (largeur 0,39)  λ = 0,43  fond = 21,0 %  | χ² = 142,1 pour 3 ddl, p = 0,000
+  puce PARFAITE, mêmes tirs
+     M = 5,00   (vrai : 5)   95 % : [4,99 ; 5,01]  (largeur 0,02)  | χ² = 0,0 pour 6 ddl, p = 1,000
+
+=== VRAIE puce ibm_fez, job dc65jhuq4uuc73ab3us0 : 6 qubits, N = 64, vrai nombre de jumeaux M = 7 [3, 5, 11, 17, 29, 41, 59]
+    tours        :      0       1       2       3       4       5       6
+    mesuré (%)   :   11.2    19.4    16.1    12.3    11.4    11.9    11.5
+    parfait (%)  :   10.9    71.8    98.7    49.7     1.2    28.8    89.5
+    portes 2q    :      0     234     472     721    1038    1286    1526
+  CLASSIQUE (0 tour : tirage au hasard)
+     M = 7,18   (vrai : 7)   95 % : [6,75 ; 7,62]  (largeur 0,87)
+  QUANTIQUE, bruit naïf, tous les tours
+     M = 7,58   (vrai : 7)   95 % : [7,36 ; 7,79]  (largeur 0,43)  λ = 0,14  | χ² = 62,0 pour 5 ddl, p = 0,000
+  QUANTIQUE, bruit libre, tous les tours
+     M = 6,81   (vrai : 7)   95 % : [6,39 ; 7,23]  (largeur 0,84)  λ = 0,15  fond = 12,0 %  | χ² = 49,3 pour 4 ddl, p = 0,000
+  QUANTIQUE, bruit libre, SANS le tour 0
+     M = 3,68   (vrai : 7)   95 % : [3,24 ; 4,30]  (largeur 1,06)  λ = 0,24  fond = 11,5 %  | χ² = 2,9 pour 3 ddl, p = 0,413
+  puce PARFAITE, mêmes tirs
+     M = 7,00   (vrai : 7)   95 % : [6,98 ; 7,02]  (largeur 0,04)  | χ² = 0,0 pour 6 ddl, p = 1,000
+
+résultats : resultats/comptage_jumeaux_vraie_2026-11-29_18h0014.json

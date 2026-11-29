@@ -40,7 +40,7 @@ python casser_rsa_15.py --vraie --oui # vraie puce (vérifie d'abord que le plan
 
 Le même principe vaut pour `bell_chsh.py`, `mermin.py`, `ghz_grand.py`, `teleportation.py`, `correction_erreurs.py`, `grover_jumeaux.py`, `fourier_jumeaux.py` et `diagnostic_fourier.py`.
 
-**En préparation : `comptage_jumeaux.py`.** La puce *compte* les nombres jumeaux (p et p + 2 premiers) sans les lister, à partir de la vitesse de la « vague » de Grover (0 à 6 tours, 5 et 6 qubits). Pour l'instant, seulement en simulation (`--matin`, `--simu`) : avec le bruit imité d'ibm_fez, l'estimation quantique est plus serrée que le simple tirage au hasard, mais biaisée (6 qubits : 5,9 au lieu de 7). Le passage sur la vraie puce viendra ensuite.
+**Compter sans lister : `comptage_jumeaux.py`.** La puce *compte* les nombres jumeaux (p et p + 2 premiers) sans les lister, à partir de la vitesse de la « vague » de Grover (0 à 6 tours, 5 et 6 qubits). Sur la vraie puce ibm_fez (29/11/2026, 14 × 8 000 tirs, 36 s), le **tirage au hasard** trouve le bon nombre (4,96 pour 5 ; 7,18 pour 7), mais **pas l'estimation quantique** (4,57 pour 5 ; 6,81 pour 7, avec un modèle rejeté par le test du χ²). À 6 qubits, la vague est presque écrasée par le bruit (19 % au mieux, au lieu de 72 %). Résultat honnête : sur cette puce, le comptage quantique ne fait pas mieux que le hasard.
 
 **La clé IBM ne doit jamais entrer dans le dépôt.** Les programmes la lisent dans la variable d'environnement `IBM_QUANTUM_CLE` ou dans le fichier `~/.config/ibm_quantum_cle` (à protéger avec `chmod 600`).
 
