@@ -1,0 +1,10 @@
+08:14:43 cibles (jumeaux p, p+2 < 34) : [3, 5, 11, 17, 29]
+08:14:49 Compte : plan open / free ; temps gratuit restant 545 s
+08:14:52 Machine : ibm_fez (file : 0 jobs)
+08:14:53 portes à 2 qubits par circuit : [0, 104, 196, 306]
+08:14:54 Job envoyé : dc5t1rls2omc738h89h0 — attente...
+08:15:09 VRAIE puce ibm_fez | 0 tour(s) : jumeaux trouvés  15.8 % (théorie  15.6 %, hasard 15,6 %) ; plus fréquents : [2, 27, 29, 17, 28]
+08:15:09 VRAIE puce ibm_fez | 1 tour(s) : jumeaux trouvés  50.8 % (théorie  88.1 %, hasard 15,6 %) ; plus fréquents : [3, 5, 29, 11, 17]
+08:15:09 VRAIE puce ibm_fez | 2 tour(s) : jumeaux trouvés  36.0 % (théorie  80.2 %, hasard 15,6 %) ; plus fréquents : [3, 5, 29, 11, 17]
+08:15:09 VRAIE puce ibm_fez | 3 tour(s) : jumeaux trouvés  22.0 % (théorie   8.6 %, hasard 15,6 %) ; plus fréquents : [3, 1, 5, 29, 11]
+08:15:09 Temps quantique consommé : 0 s

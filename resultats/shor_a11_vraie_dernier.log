@@ -1,0 +1,19 @@
+qiskit_runtime_service._discover_account:WARNING:2026-11-29 08:07:09,375: Loading account with the given token. A saved account will not be used.
+qiskit_runtime_service.__init__:WARNING:2026-11-29 08:07:12,591: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: open-instance. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+08:07:13 Compte : plan open / free ; temps gratuit restant 548 s
+qiskit_runtime_service.backends:WARNING:2026-11-29 08:07:13,789: Loading instance: open-instance, plan: open
+qiskit_runtime_service.backends:WARNING:2026-11-29 08:07:16,169: Using instance: open-instance, plan: open
+08:07:16 Machine : ibm_fez (file : 2 jobs)
+08:07:17 65 portes à 2 qubits, profondeur 210
+08:07:18 Job envoyé : dc5su9inj2vs73dm0d10 — attente...
+08:07:29 VRAIE puce ibm_fez : mesures attendues (0,2,4,6) 98.1 % (hasard 50 %, parfait 100 %) | tirs qui donnent 3 x 5 : 46.8 % (hasard 37,5 %)
+08:07:29    0 (0/8) :  48.5 %  période None  facteurs None
+08:07:29    1 (1/8) :   0.7 %  période 8  facteurs None
+08:07:29    2 (2/8) :   1.3 %  période 4  facteurs None
+08:07:29    3 (3/8) :   0.3 %  période 8  facteurs None
+08:07:29    4 (4/8) :  46.8 %  période 2  facteurs [3, 5]
+08:07:29    5 (5/8) :   0.5 %  période 8  facteurs None
+08:07:29    6 (6/8) :   1.6 %  période 4  facteurs None
+08:07:29    7 (7/8) :   0.3 %  période 8  facteurs None
+08:07:29    écart à l'idéal : 0.047  (hasard pur : 0.500)
+08:07:29 Temps quantique consommé : 0 s

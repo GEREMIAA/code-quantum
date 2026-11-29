@@ -1,0 +1,7 @@
+# jamais de clé IBM dans le dépôt
+*cle*
+!casser_rsa_15.py
+apikey.json
+.env
+__pycache__/
+.venv/

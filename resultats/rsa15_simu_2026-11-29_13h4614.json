@@ -1,0 +1,327 @@
+{
+ "N": 15,
+ "e": 3,
+ "message_chiffre": [
+  7,
+  1,
+  3,
+  9,
+  14
+ ],
+ "tirs": 4000,
+ "parfait": [
+  {
+   "a": 7,
+   "tirs": 4000,
+   "comptes": {
+    "0": 1036,
+    "1": 0,
+    "2": 995,
+    "3": 0,
+    "4": 976,
+    "5": 0,
+    "6": 993,
+    "7": 0
+   },
+   "utiles": 0.497,
+   "hasard": 0.25,
+   "detail": [
+    {
+     "mesure": 0,
+     "proportion": 0.259,
+     "periode": null,
+     "facteurs": null
+    },
+    {
+     "mesure": 1,
+     "proportion": 0,
+     "periode": 8,
+     "facteurs": null
+    },
+    {
+     "mesure": 2,
+     "proportion": 0.24875,
+     "periode": 4,
+     "facteurs": [
+      3,
+      5
+     ]
+    },
+    {
+     "mesure": 3,
+     "proportion": 0,
+     "periode": 8,
+     "facteurs": null
+    },
+    {
+     "mesure": 4,
+     "proportion": 0.244,
+     "periode": null,
+     "facteurs": null
+    },
+    {
+     "mesure": 5,
+     "proportion": 0,
+     "periode": 8,
+     "facteurs": null
+    },
+    {
+     "mesure": 6,
+     "proportion": 0.24825,
+     "periode": 4,
+     "facteurs": [
+      3,
+      5
+     ]
+    },
+    {
+     "mesure": 7,
+     "proportion": 0,
+     "periode": 8,
+     "facteurs": null
+    }
+   ]
+  },
+  {
+   "a": 11,
+   "tirs": 4000,
+   "comptes": {
+    "0": 1968,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 2032,
+    "5": 0,
+    "6": 0,
+    "7": 0
+   },
+   "utiles": 0.508,
+   "hasard": 0.125,
+   "detail": [
+    {
+     "mesure": 0,
+     "proportion": 0.492,
+     "periode": null,
+     "facteurs": null
+    },
+    {
+     "mesure": 1,
+     "proportion": 0,
+     "periode": 8,
+     "facteurs": null
+    },
+    {
+     "mesure": 2,
+     "proportion": 0,
+     "periode": 4,
+     "facteurs": null
+    },
+    {
+     "mesure": 3,
+     "proportion": 0,
+     "periode": 8,
+     "facteurs": null
+    },
+    {
+     "mesure": 4,
+     "proportion": 0.508,
+     "periode": 2,
+     "facteurs": [
+      3,
+      5
+     ]
+    },
+    {
+     "mesure": 5,
+     "proportion": 0,
+     "periode": 8,
+     "facteurs": null
+    },
+    {
+     "mesure": 6,
+     "proportion": 0,
+     "periode": 4,
+     "facteurs": null
+    },
+    {
+     "mesure": 7,
+     "proportion": 0,
+     "periode": 8,
+     "facteurs": null
+    }
+   ]
+  }
+ ],
+ "bruit": [
+  {
+   "a": 7,
+   "tirs": 4000,
+   "comptes": {
+    "0": 964,
+    "1": 37,
+    "2": 916,
+    "3": 31,
+    "4": 1049,
+    "5": 30,
+    "6": 938,
+    "7": 35
+   },
+   "utiles": 0.4635,
+   "hasard": 0.25,
+   "detail": [
+    {
+     "mesure": 0,
+     "proportion": 0.241,
+     "periode": null,
+     "facteurs": null
+    },
+    {
+     "mesure": 1,
+     "proportion": 0.00925,
+     "periode": 8,
+     "facteurs": null
+    },
+    {
+     "mesure": 2,
+     "proportion": 0.229,
+     "periode": 4,
+     "facteurs": [
+      3,
+      5
+     ]
+    },
+    {
+     "mesure": 3,
+     "proportion": 0.00775,
+     "periode": 8,
+     "facteurs": null
+    },
+    {
+     "mesure": 4,
+     "proportion": 0.26225,
+     "periode": null,
+     "facteurs": null
+    },
+    {
+     "mesure": 5,
+     "proportion": 0.0075,
+     "periode": 8,
+     "facteurs": null
+    },
+    {
+     "mesure": 6,
+     "proportion": 0.2345,
+     "periode": 4,
+     "facteurs": [
+      3,
+      5
+     ]
+    },
+    {
+     "mesure": 7,
+     "proportion": 0.00875,
+     "periode": 8,
+     "facteurs": null
+    }
+   ]
+  },
+  {
+   "a": 11,
+   "tirs": 4000,
+   "comptes": {
+    "0": 1947,
+    "1": 35,
+    "2": 36,
+    "3": 5,
+    "4": 1905,
+    "5": 29,
+    "6": 37,
+    "7": 6
+   },
+   "utiles": 0.47625,
+   "hasard": 0.125,
+   "detail": [
+    {
+     "mesure": 0,
+     "proportion": 0.48675,
+     "periode": null,
+     "facteurs": null
+    },
+    {
+     "mesure": 1,
+     "proportion": 0.00875,
+     "periode": 8,
+     "facteurs": null
+    },
+    {
+     "mesure": 2,
+     "proportion": 0.009,
+     "periode": 4,
+     "facteurs": null
+    },
+    {
+     "mesure": 3,
+     "proportion": 0.00125,
+     "periode": 8,
+     "facteurs": null
+    },
+    {
+     "mesure": 4,
+     "proportion": 0.47625,
+     "periode": 2,
+     "facteurs": [
+      3,
+      5
+     ]
+    },
+    {
+     "mesure": 5,
+     "proportion": 0.00725,
+     "periode": 8,
+     "facteurs": null
+    },
+    {
+     "mesure": 6,
+     "proportion": 0.00925,
+     "periode": 4,
+     "facteurs": null
+    },
+    {
+     "mesure": 7,
+     "proportion": 0.0015,
+     "periode": 8,
+     "facteurs": null
+    }
+   ]
+  }
+ ],
+ "eve": {
+  "essais": [
+   {
+    "a": 7,
+    "mesure": 0,
+    "periode": null,
+    "facteurs": null
+   },
+   {
+    "a": 7,
+    "mesure": 4,
+    "periode": null,
+    "facteurs": null
+   },
+   {
+    "a": 7,
+    "mesure": 6,
+    "periode": 4,
+    "facteurs": [
+     3,
+     5
+    ]
+   }
+  ],
+  "p": 3,
+  "q": 5,
+  "d": 3,
+  "message_dechiffre": "MALIN"
+ }
+}

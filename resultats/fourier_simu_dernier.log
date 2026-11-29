@@ -1,0 +1,25 @@
+  qc.append(Diagonal([-1 if k in op[1] else 1 for k in range(N)]), range(NQ))
+  qc.append(Diagonal([-1 if k in op[1] else 1 for k in range(N)]), range(NQ))
+  qc.append(Diagonal([-1 if k in op[1] else 1 for k in range(N)]), range(NQ))
+  qc.append(Diagonal([-1 if k in op[1] else 1 for k in range(N)]), range(NQ))
+Prédiction pour une puce parfaite (un tour de Grover, puis la transformée de Fourier ; en % des tirs) :
+   circuit                                   k = 0    k = 16    k = 5, 11, 21, 27 (chacune)    k = 8, 24 (chacune)    la plus haute des autres
+   jumeaux, Fourier                           47.3      9.8            5.5                          0.4                    2.0
+   autre habitude (1 modulo 4), Fourier       47.3      9.8            0.1                          9.8                    2.3
+   sans habitude, Fourier                     47.3      9.8            1.6                          0.4                    2.2
+   au hasard : 3.1 % par fréquence. Sans Fourier, un tour de Grover met 88.1 % sur les jumeaux.
+   (le simulateur de portes redonne la formule directe : vérifié)
+12:33:48 vérification | jumeaux, Fourier : écart à la prédiction 0.034 (sans retourner les bits : 0.241)
+12:33:48 vérification | autre habitude (1 modulo 4), Fourier : écart à la prédiction 0.020 (sans retourner les bits : 0.381)
+12:33:48 vérification | sans habitude, Fourier : écart à la prédiction 0.022 (sans retourner les bits : 0.174)
+12:33:48 vérification | jumeaux, sans Fourier : écart à la prédiction 0.020
+12:33:48 vérification réussie : le circuit fait bien ce que dit la prédiction
+12:33:48 parfait | jumeaux, Fourier : k = 0 : 45.4 % ; k = 16 : 11.2 % ; k = 5, 11, 21, 27 ensemble : 22.0 % (puce parfaite 22.1 %, hasard 12,5 % : +18.1 écarts-types) ; k = 8, 24 ensemble : 0.7 % (puce parfaite 0.8 %, hasard 6,2 % : -14.5 écarts-types)
+12:33:48 parfait | autre habitude (1 modulo 4), Fourier : k = 0 : 48.4 % ; k = 16 : 9.7 % ; k = 5, 11, 21, 27 ensemble : 0.2 % (puce parfaite 0.3 %, hasard 12,5 % : -23.5 écarts-types) ; k = 8, 24 ensemble : 19.0 % (puce parfaite 19.5 %, hasard 6,2 % : +33.2 écarts-types)
+12:33:48 parfait | sans habitude, Fourier : k = 0 : 47.2 % ; k = 16 : 10.3 % ; k = 5, 11, 21, 27 ensemble : 6.1 % (puce parfaite 6.4 %, hasard 12,5 % : -12.3 écarts-types) ; k = 8, 24 ensemble : 0.7 % (puce parfaite 0.8 %, hasard 6,2 % : -14.4 écarts-types)
+12:33:48 parfait | jumeaux, sans Fourier : nombres marqués trouvés 89.4 % (puce parfaite 88.1 %, hasard 15,6 %)
+12:33:48 portes à 2 qubits par circuit : [130, 130, 130, 104]
+12:33:54 bruit imité ibm_fez | jumeaux, Fourier : k = 0 : 29.6 % ; k = 16 : 9.2 % ; k = 5, 11, 21, 27 ensemble : 16.1 % (puce parfaite 22.1 %, hasard 12,5 % : +6.8 écarts-types) ; k = 8, 24 ensemble : 4.5 % (puce parfaite 0.8 %, hasard 6,2 % : -4.4 écarts-types)
+12:33:54 bruit imité ibm_fez | autre habitude (1 modulo 4), Fourier : k = 0 : 32.2 % ; k = 16 : 8.7 % ; k = 5, 11, 21, 27 ensemble : 2.9 % (puce parfaite 0.3 %, hasard 12,5 % : -18.4 écarts-types) ; k = 8, 24 ensemble : 16.0 % (puce parfaite 19.5 %, hasard 6,2 % : +25.5 écarts-types)
+12:33:54 bruit imité ibm_fez | sans habitude, Fourier : k = 0 : 31.3 % ; k = 16 : 7.7 % ; k = 5, 11, 21, 27 ensemble : 6.8 % (puce parfaite 6.4 %, hasard 12,5 % : -10.9 écarts-types) ; k = 8, 24 ensemble : 4.0 % (puce parfaite 0.8 %, hasard 6,2 % : -5.7 écarts-types)
+12:33:54 bruit imité ibm_fez | jumeaux, sans Fourier : nombres marqués trouvés 61.7 % (puce parfaite 88.1 %, hasard 15,6 %)

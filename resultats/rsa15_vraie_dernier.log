@@ -1,0 +1,28 @@
+15:29:11 Alice : p = 3, q = 5 (secrets) ; clé publique N = 15, e = 3
+15:29:11 Bob : « MALIN » -> nombres [13, 1, 12, 9, 14] -> chiffré (m^3 mod 15) : [7, 1, 3, 9, 14]
+15:29:15 Compte : plan open / free ; temps gratuit restant 392 s
+15:29:18 Machine : ibm_kingston (file : 1 jobs)
+15:29:19 portes à 2 qubits : [256, 65]
+15:29:21 Job envoyé : dc63dg2nj2vs73dm8c20 — attente...
+15:29:32 VRAIE puce ibm_kingston | a = 7 : tirs qui donnent p x q : 44.4 % (hasard 25.0 %)
+15:29:32      mesure 0 (0/8) :  26.3 %   période None   facteurs None
+15:29:32      mesure 1 (1/8) :   1.4 %   période 8   facteurs None
+15:29:32      mesure 2 (2/8) :  21.5 %   période 4   facteurs [3, 5]
+15:29:32      mesure 3 (3/8) :   1.0 %   période 8   facteurs None
+15:29:32      mesure 4 (4/8) :  25.1 %   période None   facteurs None
+15:29:32      mesure 5 (5/8) :   0.9 %   période 8   facteurs None
+15:29:32      mesure 6 (6/8) :  22.9 %   période 4   facteurs [3, 5]
+15:29:32      mesure 7 (7/8) :   1.1 %   période 8   facteurs None
+15:29:32 VRAIE puce ibm_kingston | a = 11 : tirs qui donnent p x q : 49.3 % (hasard 12.5 %)
+15:29:32      mesure 0 (0/8) :  47.6 %   période None   facteurs None
+15:29:32      mesure 1 (1/8) :   0.6 %   période 8   facteurs None
+15:29:32      mesure 2 (2/8) :   0.8 %   période 4   facteurs None
+15:29:32      mesure 3 (3/8) :   0.2 %   période 8   facteurs None
+15:29:32      mesure 4 (4/8) :  49.3 %   période 2   facteurs [3, 5]
+15:29:32      mesure 5 (5/8) :   0.6 %   période 8   facteurs None
+15:29:32      mesure 6 (6/8) :   0.8 %   période 4   facteurs None
+15:29:32      mesure 7 (7/8) :   0.2 %   période 8   facteurs None
+15:29:32 Ève : a = 7, la puce a donné la mesure 6 -> période 4 -> pgcd(7^2 ± 1, 15) -> 3 x 5
+15:29:32 Ève : φ = (3-1)(5-1) = 8 ; clé secrète d = inverse de 3 modulo 8 = 3
+15:29:32 Ève : message déchiffré : « MALIN »  (il fallait 3 tir(s) de la puce)
+15:29:32 résultats : resultats/rsa15_vraie_2026-11-29_15h2911.json

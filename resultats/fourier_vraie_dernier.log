@@ -1,0 +1,9 @@
+12:35:08 Compte : plan open / free ; temps gratuit restant 538 s
+12:35:11 Machine : ibm_fez (file : 0 jobs)
+12:35:12 portes à 2 qubits par circuit : [130, 130, 130, 104]
+12:35:13 Job envoyé : dc60rsds2omc738hchj0 — attente...
+12:35:28 VRAIE puce ibm_fez | jumeaux, Fourier : k = 0 : 20.7 % ; k = 16 : 7.6 % ; k = 5, 11, 21, 27 ensemble : 15.0 % (puce parfaite 22.1 %, hasard 12,5 % : +4.7 écarts-types) ; k = 8, 24 ensemble : 5.0 % (puce parfaite 0.8 %, hasard 6,2 % : -3.2 écarts-types)
+12:35:28 VRAIE puce ibm_fez | autre habitude (1 modulo 4), Fourier : k = 0 : 20.4 % ; k = 16 : 8.0 % ; k = 5, 11, 21, 27 ensemble : 4.7 % (puce parfaite 0.3 %, hasard 12,5 % : -15.0 écarts-types) ; k = 8, 24 ensemble : 15.8 % (puce parfaite 19.5 %, hasard 6,2 % : +25.1 écarts-types)
+12:35:28 VRAIE puce ibm_fez | sans habitude, Fourier : k = 0 : 22.0 % ; k = 16 : 8.0 % ; k = 5, 11, 21, 27 ensemble : 8.0 % (puce parfaite 6.4 %, hasard 12,5 % : -8.6 écarts-types) ; k = 8, 24 ensemble : 5.5 % (puce parfaite 0.8 %, hasard 6,2 % : -2.1 écarts-types)
+12:35:28 VRAIE puce ibm_fez | jumeaux, sans Fourier : nombres marqués trouvés 51.3 % (puce parfaite 88.1 %, hasard 15,6 %)
+12:35:28 Temps quantique consommé : 7 s

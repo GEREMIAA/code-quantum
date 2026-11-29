@@ -1,0 +1,6 @@
+23:12:31 Compte : plan open / free ; temps gratuit restant 570 s
+23:12:34 Machine : ibm_fez (file : 0 jobs)
+23:12:35 VRAIE puce ibm_fez : paire choisie (143, 144) (erreur porte 0.0022, lecture 0.0048 / 0.0026)
+23:12:36 Job envoyé : dc5l3l6q4uuc73aafae0 — attente...
+23:28:28 Temps quantique consommé : 0 s
+23:28:28 VRAIE puce ibm_fez : S brut = 2.719 ± 0.016 | S corrigé lecture = 2.753   (classique <= 2, max 2,828)

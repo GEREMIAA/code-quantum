@@ -1,0 +1,190 @@
+{
+ "N": 15,
+ "e": 3,
+ "message_chiffre": [
+  7,
+  1,
+  3,
+  9,
+  14
+ ],
+ "tirs": 4000,
+ "vraie": [
+  {
+   "a": 7,
+   "tirs": 4000,
+   "comptes": {
+    "0": 1051,
+    "1": 54,
+    "2": 859,
+    "3": 40,
+    "4": 1003,
+    "5": 34,
+    "6": 915,
+    "7": 44
+   },
+   "utiles": 0.4435,
+   "hasard": 0.25,
+   "detail": [
+    {
+     "mesure": 0,
+     "proportion": 0.26275,
+     "periode": null,
+     "facteurs": null
+    },
+    {
+     "mesure": 1,
+     "proportion": 0.0135,
+     "periode": 8,
+     "facteurs": null
+    },
+    {
+     "mesure": 2,
+     "proportion": 0.21475,
+     "periode": 4,
+     "facteurs": [
+      3,
+      5
+     ]
+    },
+    {
+     "mesure": 3,
+     "proportion": 0.01,
+     "periode": 8,
+     "facteurs": null
+    },
+    {
+     "mesure": 4,
+     "proportion": 0.25075,
+     "periode": null,
+     "facteurs": null
+    },
+    {
+     "mesure": 5,
+     "proportion": 0.0085,
+     "periode": 8,
+     "facteurs": null
+    },
+    {
+     "mesure": 6,
+     "proportion": 0.22875,
+     "periode": 4,
+     "facteurs": [
+      3,
+      5
+     ]
+    },
+    {
+     "mesure": 7,
+     "proportion": 0.011,
+     "periode": 8,
+     "facteurs": null
+    }
+   ]
+  },
+  {
+   "a": 11,
+   "tirs": 4000,
+   "comptes": {
+    "0": 1903,
+    "1": 23,
+    "2": 33,
+    "3": 7,
+    "4": 1971,
+    "5": 23,
+    "6": 33,
+    "7": 7
+   },
+   "utiles": 0.49275,
+   "hasard": 0.125,
+   "detail": [
+    {
+     "mesure": 0,
+     "proportion": 0.47575,
+     "periode": null,
+     "facteurs": null
+    },
+    {
+     "mesure": 1,
+     "proportion": 0.00575,
+     "periode": 8,
+     "facteurs": null
+    },
+    {
+     "mesure": 2,
+     "proportion": 0.00825,
+     "periode": 4,
+     "facteurs": null
+    },
+    {
+     "mesure": 3,
+     "proportion": 0.00175,
+     "periode": 8,
+     "facteurs": null
+    },
+    {
+     "mesure": 4,
+     "proportion": 0.49275,
+     "periode": 2,
+     "facteurs": [
+      3,
+      5
+     ]
+    },
+    {
+     "mesure": 5,
+     "proportion": 0.00575,
+     "periode": 8,
+     "facteurs": null
+    },
+    {
+     "mesure": 6,
+     "proportion": 0.00825,
+     "periode": 4,
+     "facteurs": null
+    },
+    {
+     "mesure": 7,
+     "proportion": 0.00175,
+     "periode": 8,
+     "facteurs": null
+    }
+   ]
+  }
+ ],
+ "eve": {
+  "essais": [
+   {
+    "a": 7,
+    "mesure": 0,
+    "periode": null,
+    "facteurs": null
+   },
+   {
+    "a": 7,
+    "mesure": 4,
+    "periode": null,
+    "facteurs": null
+   },
+   {
+    "a": 7,
+    "mesure": 6,
+    "periode": 4,
+    "facteurs": [
+     3,
+     5
+    ]
+   }
+  ],
+  "p": 3,
+  "q": 5,
+  "d": 3,
+  "message_dechiffre": "MALIN"
+ },
+ "machine": "ibm_kingston",
+ "job": "dc63dg2nj2vs73dm8c20",
+ "portes_2q": [
+  256,
+  65
+ ]
+}
